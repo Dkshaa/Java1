@@ -1,0 +1,21 @@
+package day2;
+
+public class Student {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//local variables
+//		int sno=100;
+//		String sname = "Diksha";
+//		float sal =234.56f;
+//		long contact= 2356356317836189L;
+		
+		int num1=10;
+		int num2 =20;
+		int sum = num1 + num2;
+		System.out.println(sum);
+
+	}
+
+}

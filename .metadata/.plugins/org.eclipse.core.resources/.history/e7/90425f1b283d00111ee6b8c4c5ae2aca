@@ -1,0 +1,16 @@
+package Constructors;
+
+public class Test {
+	
+	int i;
+	//default constructor-->will be executed at object creation time
+	public Test() {
+		System.out.println("Default constructor");
+	}
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Test t =new Test();
+
+	}
+
+}

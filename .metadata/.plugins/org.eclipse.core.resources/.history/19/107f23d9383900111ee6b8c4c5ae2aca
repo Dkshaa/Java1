@@ -1,0 +1,18 @@
+package day2;
+
+public class Product {
+	int pid;
+	
+void displayDetails() {
+	pid=100;
+}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Product pd = new Product();
+		pd.displayDetails();
+		
+
+	}
+
+}

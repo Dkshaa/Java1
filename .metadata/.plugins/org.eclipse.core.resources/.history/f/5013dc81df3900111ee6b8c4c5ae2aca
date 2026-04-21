@@ -1,0 +1,21 @@
+package day2;
+
+public class Product {
+	int pid;
+	String pname;
+	
+	void displayDetails() {
+		pid=100;
+		System.out.println("Product Id is :" + pid);
+}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Product pd = new Product();
+		System.out.println(pd.pid+"\t"+pd.pname);//0 null
+		pd.displayDetails();
+		System.out.println(pd.pid+"\t"+pd.pname);
+
+	}
+
+}

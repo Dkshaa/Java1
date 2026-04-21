@@ -1,0 +1,23 @@
+package Constructors;
+
+public class Parameterized {
+
+	public static void main(String[] args) {
+		int i;
+		//default constructor-->will be stored at object creation time
+		public Parameterized() {
+			i=100;
+			System.out.println("Default constructor");
+		}
+		public Test(int i) {
+			this.i = i;
+		}
+		public static void main(String[] args) {
+			// TODO Auto-generated method stub
+			Test t =new Test();
+			Test t1 = new Test();
+			System.out.println(t1);
+		}
+
+	}
+}

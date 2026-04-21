@@ -1,0 +1,33 @@
+package day2;
+
+public class Student {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//local variables
+			int sno=100;
+			String sname = "Diksha";
+			float sal =234.56f;
+			long contact= 2356356317836189L;
+		
+		//sum of 2 numbers
+			int num1=10;
+			int num2 =20;
+			int sum = num1 + num2;
+			System.out.println(sum);
+		
+		//swapping 2 numbers
+			int a=3;
+			int b=4;
+			System.out.println("a="+ a + ",b =" +b);
+			int temp =a;
+			a=b;
+			b=a;
+			
+			System.out.println("a="+ a + ",b =" +b);
+		
+
+	}
+
+}

@@ -1,0 +1,60 @@
+package Constructors;
+
+public class Employeemanagement {
+	int empId;
+	String empName;
+	int salary;
+	
+	/**
+	 * @return the empId
+	 */
+	public int getEmpId() {
+		return empId;
+	}
+
+	/**
+	 * @param empId the empId to set
+	 */
+	public void setEmpId(int empId) {
+		this.empId = empId;
+	}
+
+	/**
+	 * @return the empName
+	 */
+	public String getEmpName() {
+		return empName;
+	}
+
+	/**
+	 * @param empName the empName to set
+	 */
+	public void setEmpName(String empName) {
+		this.empName = empName;
+	}
+
+	/**
+	 * @return the salary
+	 */
+	public int getSalary() {
+		return salary;
+	}
+
+	/**
+	 * @param salary the salary to set
+	 */
+	public void setSalary(int salary) {
+		this.salary = salary;
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Employeemanagement em = new Employeemanagement();
+		em.setEmpId(0);
+		em.setEmpName("shiva");
+		em.setSalary(100);
+		System.out.println(em.getEmpId()+" "+ em.getEmpName()+" "+em.getSalary());
+
+	}
+
+}

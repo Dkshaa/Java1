@@ -1,0 +1,15 @@
+package day2;
+
+public class Employee {
+	int eno;
+	String ename="Keeran";
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Employee emp = new Employee();
+		System.out.println(emp.ename);
+		//Object
+	}
+
+}

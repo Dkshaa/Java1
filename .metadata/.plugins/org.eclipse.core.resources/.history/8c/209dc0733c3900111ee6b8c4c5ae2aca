@@ -1,0 +1,24 @@
+package day2;
+
+public class Subtraction {
+	
+	int sub(int a,int b) {
+		int result = a-b;
+		return result;
+		
+	}
+//	String div(int a ,int b) {
+//		int res = a/b;
+//		return res;
+//	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Subtraction s = new Subtraction();
+		int result = s.sub(10,5);
+		System.out.println("Subtraction: " +result);
+//		System.out.println("Division: " +result);
+
+	}
+
+}
